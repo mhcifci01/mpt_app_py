@@ -1,0 +1,5 @@
+risk_free_rate: 0.02
+trading_days: 252
+tickers: [AAPL, MSFT, GOOG]
+start: 2020-01-01
+end: 2025-01-01
